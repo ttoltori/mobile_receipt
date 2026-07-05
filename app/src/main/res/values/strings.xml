@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">영수증태그</string>
+
+    <string name="tab_month">월별</string>
+    <string name="tab_tag">태그별</string>
+    <string name="tab_unclassified">미분류</string>
+
+    <string name="this_month_summary_format">이번 달 · %1$s</string>
+    <string name="capture_button">촬영/등록</string>
+
+    <string name="empty_state_title">아직 등록된 영수증이 없어요</string>
+    <string name="empty_state_message">아래 버튼을 눌러 첫 영수증을 촬영하거나\n갤러리에서 사진을 가져와 보세요.</string>
+
+    <string name="capture_sheet_title">영수증 가져오기</string>
+    <string name="capture_from_camera">카메라로 촬영</string>
+    <string name="capture_from_gallery">갤러리에서 선택</string>
+
+    <string name="quick_input_hint">예: 주유비 6월 35000</string>
+    <string name="preview_tag_empty">태그 없음</string>
+    <string name="preview_format">태그: %1$s · 금액: %2$s</string>
+    <string name="amount_dialog_title">금액 입력</string>
+    <string name="amount_dialog_hint">숫자만 입력</string>
+    <string name="confirm">확인</string>
+    <string name="cancel">취소</string>
+    <string name="save">저장</string>
+    <string name="saved_message">저장되었습니다</string>
+    <string name="error_no_image">이미지를 찾을 수 없습니다</string>
+    <string name="tag_suggestion_title">자주 쓰는 태그</string>
+
+    <string name="list_subtitle_format">%1$d건 · %2$s</string>
+    <string name="list_empty_message">이 그룹에는 아직 영수증이 없어요</string>
+
+    <string name="delete">삭제</string>
+    <string name="delete_confirm_title">영수증을 삭제할까요?</string>
+    <string name="delete_confirm_message">삭제한 영수증은 복구할 수 없습니다.</string>
+    <string name="delete_scheduled_message">영수증을 삭제했습니다</string>
+    <string name="undo">실행 취소</string>
+    <string name="share_title">영수증 공유</string>
+    <string name="submitted_label">제출 완료</string>
+    <string name="tag_label">태그</string>
+    <string name="amount_label">금액</string>
+</resources>

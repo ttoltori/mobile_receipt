@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="primary">#2F6FED</color>
+    <color name="primary_dark">#1E4FBE</color>
+    <color name="primary_light">#E8F0FE</color>
+    <color name="accent">#FF7A59</color>
+
+    <color name="text_primary">#1A1D29</color>
+    <color name="text_secondary">#5B6270</color>
+    <color name="text_hint">#9AA0AC</color>
+
+    <color name="divider">#EDEEF2</color>
+    <color name="card_shadow">#14000000</color>
+
+    <color name="success">#2E9E5B</color>
+    <color name="danger">#E5484D</color>
+
+    <color name="chip_bg">#EFF3FF</color>
+    <color name="chip_text">#2F6FED</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="ic_launcher_background">#2F6FED</color>
+</resources>
